@@ -16,7 +16,7 @@ An interactive Power BI dashboard analysing sales, profit, shipping and customer
 - **West** leads regional sales ($522K); **South** is lowest ($252K)
 - **Office Supplies** is the top category ($643K), ahead of Technology and Furniture
 - Top 3 sub-categories: **Phones, Chairs, Binders**
-- **58%** of orders ship via Standard Class
+- **59%** of orders ship via Standard Class
 - Overall profit margin: **11.19%**
 
 ## What I built
